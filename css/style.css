@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+#reader {
+  width: 300px;
+  margin: 20px auto;
+  border: 2px solid #333;
+  border-radius: 10px;
+  background: white;
+}
+
+#result {
+  margin-top: 20px;
+}
+
+#output {
+  font-weight: bold;
+  color: green;
+}
+
+#btn-stop {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #d9534f;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#btn-stop:hover {
+  background: #c9302c;
+}
